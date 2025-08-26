@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Car', 'bus', 'pick-up', 'traktor', 'van']
+
+roboflow:
+  workspace: cracks-detection-yrupe
+  project: cars-detection-l49z4
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/cracks-detection-yrupe/cars-detection-l49z4/dataset/4
